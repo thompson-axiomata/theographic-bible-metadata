@@ -1,3 +1,15 @@
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Theographic Bible Metadata
+
+[Ontology Atlas](https://thompsonaxiomata.com/atlas/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Theographic Bible Metadata architecture: knowledge, text, reference"></a>
+
+**[About this map](axiomata/README.md)**
+
+This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
+
+---
+
 # Theographic Bible Metadata
 
 Theographic is a [knowledge graph](https://www.youtube.com/watch?v=mmQl6VGvX-c) of the Bible, weaving data about people, places, and periods of time into the tapestry of God's story. This data enables smarter search algorithms, new apps, and exciting research potential. It's an open-source project to share information about the scriptures in our digital world.
